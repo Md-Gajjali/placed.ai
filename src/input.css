@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+*{
+
+    box-sizing: border-box;
+}
+
+.body{
+    font-family: "Onest", sans-serif;
+}
+
+
+@layer utilities{
+    .container{
+        width: 1600px; 
+        margin: auto;
+    }
+    .containerr{
+        width:1046px;
+        margin:auto;
+    }
+    .bg-amber-50{
+        background-color: rgb(234, 230, 230);
+    }
+}
+
+@layer components{
+    .btn{
+         @apply  hover:bg-gray-100  hover:rounded-[9px] hover:text-blue-400 p-2
+     }
+     .login{
+        @apply w-[61px] h-[41] bg-neutral-100 px-[2px] py-[10px]  rounded-[17px]  
+     }
+     .blackBTn{
+        @apply bg-black py-2.5 px-5 text-white text-[16px] font-medium rounded-2xl
+     }
+}
